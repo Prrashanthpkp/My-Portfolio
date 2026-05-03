@@ -1,0 +1,307 @@
+.contact {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #000000;
+  border-bottom: 5px solid #000000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- SECTION HEADER ---------- */
+.sectionHeader {
+  padding: 48px 48px 32px;
+  border-bottom: 3px solid #000000;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #888888;
+}
+
+.sectionTitle {
+  font-size: clamp(4rem, 10vw, 8rem);
+  font-weight: 900;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  color: #000000;
+}
+
+/* ---------- CONTENT GRID ---------- */
+.contentGrid {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  flex: 1;
+}
+
+/* ---------- LEFT COL ---------- */
+.leftCol {
+  border-right: 3px solid #000000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* INFO TABLE */
+.infoTable {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 3px solid #000000;
+}
+
+.infoRow {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  border-bottom: 2px solid #000000;
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: #000000;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  border-right: 2px solid #000000;
+}
+
+.infoValue {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.72rem;
+  color: #000000;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  word-break: break-all;
+}
+
+.infoLink {
+  color: #000000;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: none;
+}
+
+.infoLink:hover {
+  border-bottom: 1px solid #000000;
+}
+
+/* AVAILABILITY BLOCK */
+.availBlock {
+  padding: 32px 40px;
+  background: #000000;
+  color: #ffffff;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+
+.availLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #666666;
+}
+
+.availTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: #ffffff;
+  line-height: 0.9;
+}
+
+.availSub {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  color: #888888;
+  line-height: 1.7;
+}
+
+/* ---------- RIGHT COL ---------- */
+.rightCol {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+/* FORM */
+.formBlock {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #000000;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 2px solid #000000;
+}
+
+.formGroup:last-of-type {
+  border-bottom: none;
+}
+
+.formLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #888888;
+  padding: 10px 16px 0;
+}
+
+.formInput {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem;
+  color: #000000;
+  background: transparent;
+  border: none;
+  padding: 8px 16px 12px;
+  width: 100%;
+  letter-spacing: 0.05em;
+}
+
+.formInput::placeholder {
+  color: #aaaaaa;
+}
+
+.formInput:focus {
+  background: #f5f5f5;
+  outline: none;
+}
+
+.formTextarea {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem;
+  color: #000000;
+  background: transparent;
+  border: none;
+  padding: 8px 16px 12px;
+  width: 100%;
+  resize: none;
+  letter-spacing: 0.05em;
+  line-height: 1.7;
+}
+
+.formTextarea::placeholder {
+  color: #aaaaaa;
+}
+
+.formTextarea:focus {
+  background: #f5f5f5;
+  outline: none;
+}
+
+/* SUBMIT */
+.submitBtn {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+  padding: 20px 32px;
+  cursor: crosshair;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: none;
+  margin-top: 16px;
+}
+
+.submitBtn:hover {
+  background: #ffffff;
+  color: #000000;
+  border-color: #000000;
+}
+
+/* SUCCESS */
+.successBlock {
+  border: 2px solid #000000;
+  padding: 40px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.successText {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .leftCol {
+    border-right: none;
+    border-bottom: 3px solid #000000;
+  }
+
+  .sectionHeader {
+    padding: 32px 24px 24px;
+  }
+
+  .rightCol {
+    padding: 32px 24px;
+  }
+
+  .availBlock {
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .infoRow {
+    grid-template-columns: 90px 1fr;
+  }
+
+  .infoLabel {
+    font-size: 0.58rem;
+    padding: 12px 12px;
+  }
+
+  .infoValue {
+    font-size: 0.65rem;
+    padding: 12px 12px;
+  }
+
+  .submitBtn {
+    padding: 16px 20px;
+  }
+}

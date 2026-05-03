@@ -1,0 +1,541 @@
+.projects {
+  background: #ffffff;
+  color: #000000;
+  border-bottom: 5px solid #000000;
+}
+
+/* ---------- SECTION HEADER ---------- */
+.sectionHeader {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  border-bottom: 5px solid #000000;
+  min-height: 320px;
+}
+
+.headerLeft {
+  padding: 48px;
+  border-right: 3px solid #000000;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sectionTitle {
+  font-size: clamp(4rem, 10vw, 8rem);
+  font-weight: 900;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  color: #000000;
+}
+
+.headerRight {
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+  position: relative;
+}
+
+.ghostNum {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: clamp(5rem, 14vw, 12rem);
+  color: #eeeeee;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  position: absolute;
+  top: 24px;
+  right: 48px;
+}
+
+.headerDesc {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem;
+  line-height: 1.8;
+  color: #555555;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- CATEGORY HEADER ---------- */
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 40px;
+  border-bottom: 3px solid #000000;
+  border-top: 3px solid #000000;
+  background: #000000;
+}
+
+.categoryIcon {
+  font-size: 1rem;
+  color: #ffffff;
+  width: 18px;
+  height: 18px;
+}
+
+.categoryTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 1.4rem;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  flex: 1;
+}
+
+.categoryCount {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: #888888;
+}
+
+/* ---------- GAME GRID ---------- */
+.gameGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 3px solid #000000;
+}
+
+.gameCard {
+  border-right: 3px solid #000000;
+  display: flex;
+  flex-direction: column;
+  transition: none;
+  cursor: pointer;
+}
+
+.gameCard:last-child {
+  border-right: none;
+}
+
+.gameCard:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.gameCard:hover .cardNum,
+.gameCard:hover .cardType,
+.gameCard:hover .cardDesc,
+.gameCard:hover .cardTitle {
+  color: #ffffff;
+}
+
+.gameCard:hover .tag {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.gameCard:hover .dot {
+  background: #ffffff;
+}
+
+/* ---------- CARD SHARED ---------- */
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 2px solid #000000;
+}
+
+.gameCard:hover .cardHeader {
+  border-bottom-color: #333333;
+}
+
+.cardNum {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: #888888;
+  text-transform: uppercase;
+}
+
+.cardType {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  color: #555555;
+  text-transform: uppercase;
+}
+
+.cardArrow {
+  font-size: 1rem;
+  color: #000000;
+  opacity: 0;
+  transition: none;
+  text-decoration: none;
+}
+
+.frontendCard:hover .cardArrow {
+  opacity: 1;
+  color: #ffffff;
+}
+
+/* ---------- IMAGE BLOCK ---------- */
+.imageBlock {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-bottom: 2px solid #000000;
+}
+
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(20%);
+  transition: none;
+}
+
+.imageDots {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 0;
+  background: #000000;
+  border: 1px solid #000000;
+  cursor: pointer;
+  padding: 0;
+}
+
+.dotActive {
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+/* ---------- CARD BODY ---------- */
+.cardBody {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.cardTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 1.6rem;
+  letter-spacing: -0.01em;
+  line-height: 0.9;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.cardDesc {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  line-height: 1.7;
+  color: #444444;
+}
+
+.cardTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.tag {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  border: 1.5px solid #000000;
+  padding: 3px 8px;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+/* ---------- BLENDER GRID ---------- */
+.blenderGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  border-bottom: 3px solid #000000;
+}
+
+.blenderCard {
+  border-right: 2px solid #000000;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  aspect-ratio: 1;
+}
+
+.blenderCard:last-child {
+  border-right: none;
+}
+
+.blenderImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(30%);
+  transition: none;
+}
+
+.blenderLabel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.15em;
+  padding: 6px 8px;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: none;
+}
+
+.blenderCard:hover .blenderLabel {
+  opacity: 1;
+}
+
+/* ---------- FRONTEND GRID ---------- */
+.frontendGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 3px solid #000000;
+}
+
+.frontendCard {
+  border-right: 3px solid #000000;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: none;
+  position: relative;
+}
+
+.frontendCard:nth-child(3) {
+  border-right: none;
+}
+
+.frontendCard:nth-child(4) {
+  border-top: 3px solid #000000;
+}
+
+.frontendCard:nth-child(5) {
+  border-top: 3px solid #000000;
+  border-right: none;
+}
+
+.frontendCard:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.frontendCard:hover .cardNum,
+.frontendCard:hover .cardType,
+.frontendCard:hover .cardDesc,
+.frontendCard:hover .cardTitle {
+  color: #ffffff;
+}
+
+.frontendCard:hover .tag {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.frontendCard:hover .cardHeader {
+  border-bottom-color: #333333;
+}
+
+.feImageBlock {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-bottom: 2px solid #000000;
+}
+
+.feImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(20%);
+  transition: none;
+}
+
+/* ---------- IMAGE NAV ARROWS ---------- */
+.imageNav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+.navArrow {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 1rem;
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 4px 12px;
+  cursor: crosshair;
+  transition: none;
+  line-height: 1;
+}
+
+.navArrow:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.imageCounter {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  color: #ffffff;
+}
+
+/* ---------- FILLER CARD ---------- */
+.fillerCard {
+  border-right: none;
+  border-top: 3px solid #000000;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  background: #000000;
+  color: #ffffff;
+  min-height: 300px;
+}
+
+.fillerNum {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: #444444;
+}
+
+.fillerTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.fillerSub {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  line-height: 1.8;
+  color: #555555;
+}
+
+@media (max-width: 900px) {
+  .fillerCard {
+    border-top: none;
+    border-bottom: 3px solid #000000;
+  }
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+  .blenderGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .blenderCard:nth-child(3) {
+    border-right: none;
+  }
+
+  .blenderCard:nth-child(4),
+  .blenderCard:nth-child(5),
+  .blenderCard:nth-child(6) {
+    border-top: 2px solid #000000;
+  }
+
+  .blenderCard:nth-child(6) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .sectionHeader {
+    grid-template-columns: 1fr;
+  }
+
+  .headerLeft {
+    border-right: none;
+    border-bottom: 3px solid #000000;
+    padding: 32px 24px;
+  }
+
+  .headerRight {
+    padding: 32px 24px;
+    min-height: 200px;
+  }
+
+  .gameGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .gameCard {
+    border-right: none;
+    border-bottom: 3px solid #000000;
+  }
+
+  .frontendGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .frontendCard {
+    border-right: none;
+    border-bottom: 3px solid #000000;
+  }
+
+  .frontendCard:nth-child(3),
+  .frontendCard:nth-child(5) {
+    border-right: none;
+  }
+
+  .frontendCard:nth-child(4) {
+    border-top: none;
+  }
+
+  .blenderGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .blenderCard:nth-child(2n) {
+    border-right: none;
+  }
+
+  .blenderCard:nth-child(3) {
+    border-right: 2px solid #000000;
+  }
+}
+
+@media (max-width: 560px) {
+  .categoryHeader {
+    padding: 16px 20px;
+  }
+
+  .blenderGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

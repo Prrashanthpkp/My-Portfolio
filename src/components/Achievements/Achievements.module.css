@@ -1,0 +1,279 @@
+.achievements {
+  min-height: 100vh;
+  background: #000000;
+  color: #ffffff;
+  border-bottom: 5px solid #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- SECTION HEADER ---------- */
+.sectionHeader {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  border-bottom: 5px solid #ffffff;
+  min-height: 320px;
+}
+
+.headerLeft {
+  padding: 48px;
+  border-right: 3px solid #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sectionLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #666666;
+}
+
+.sectionTitle {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 900;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.headerRight {
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.manifestoWord {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: #333333;
+  text-transform: uppercase;
+  cursor: default;
+  transition: none;
+  display: block;
+}
+
+.manifestoWord:hover {
+  color: #ffffff;
+}
+
+.manifestoActive {
+  color: #ffffff;
+}
+
+/* ---------- ACHIEVEMENTS GRID ---------- */
+.achieveGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  flex: 1;
+  border-bottom: 3px solid #ffffff;
+}
+
+.achieveCard {
+  border-right: 3px solid #ffffff;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  cursor: default;
+  transition: none;
+}
+
+.achieveCard:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.achieveCard:hover .cardNum,
+.achieveCard:hover .cardDate,
+.achieveCard:hover .cardTitle,
+.achieveCard:hover .cardDesc {
+  color: #000000;
+}
+
+.cardNum {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 4rem;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #333333;
+}
+
+.cardDate {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #666666;
+}
+
+.cardTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 1.1rem;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.cardDesc {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.68rem;
+  line-height: 1.7;
+  color: #888888;
+}
+
+/* ---------- STAT CARDS ---------- */
+.statCard {
+  border-right: 3px solid #ffffff;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  background: #111111;
+  transition: none;
+  cursor: default;
+}
+
+.statCard:last-child {
+  border-right: none;
+}
+
+.statCard:hover {
+  background: #ffffff;
+}
+
+.statCard:hover .statNum,
+.statCard:hover .statLabel {
+  color: #000000;
+}
+
+.statNum {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.statLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #666666;
+  line-height: 1.6;
+}
+
+/* ---------- BOTTOM STRIP ---------- */
+.bottomStrip {
+  padding: 16px 40px;
+  border-top: 2px solid #ffffff;
+  overflow: hidden;
+}
+
+.stripText {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #444444;
+  white-space: nowrap;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+  .achieveGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .achieveCard:nth-child(3) {
+    border-right: none;
+  }
+
+  .statCard:first-of-type {
+    border-top: 3px solid #ffffff;
+  }
+
+  .statCard:last-child {
+    border-top: 3px solid #ffffff;
+    border-right: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .sectionHeader {
+    grid-template-columns: 1fr;
+  }
+
+  .headerLeft {
+    border-right: none;
+    border-bottom: 3px solid #ffffff;
+    padding: 32px 24px;
+    gap: 24px;
+  }
+
+  .headerRight {
+    padding: 32px 24px;
+  }
+
+  .achieveGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .achieveCard {
+    border-bottom: 3px solid #ffffff;
+  }
+
+  .achieveCard:nth-child(2n) {
+    border-right: none;
+  }
+
+  .achieveCard:nth-child(3) {
+    border-right: 3px solid #ffffff;
+  }
+
+  .statCard {
+    border-top: 3px solid #ffffff;
+  }
+
+  .statCard:first-of-type {
+    border-right: 3px solid #ffffff;
+    border-top: 3px solid #ffffff;
+  }
+}
+
+@media (max-width: 480px) {
+  .achieveGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .achieveCard,
+  .statCard {
+    border-right: none;
+    border-bottom: 3px solid #ffffff;
+  }
+
+  .achieveCard:nth-child(3) {
+    border-right: none;
+  }
+
+  .statCard:first-of-type {
+    border-right: none;
+  }
+
+  .bottomStrip {
+    padding: 12px 20px;
+  }
+}

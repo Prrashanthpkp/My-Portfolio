@@ -1,0 +1,385 @@
+.about {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #000000;
+  border-bottom: 5px solid #000000;
+}
+
+/* ---------- SECTION HEADER ---------- */
+.sectionHeader {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 3px solid #000000;
+}
+
+.headerLeft {
+  padding: 32px 40px;
+  border-right: 3px solid #000000;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.headerRight {
+  padding: 32px 40px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sectionLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #666666;
+}
+
+.sectionNum {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 6rem;
+  line-height: 0.85;
+  color: #dddddd;
+  letter-spacing: -0.04em;
+}
+
+.sectionTitle {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #000000;
+  line-height: 1;
+}
+
+/* ---------- CONTENT GRID ---------- */
+.contentGrid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: calc(100vh - 140px);
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+  border-right: 3px solid #000000;
+  display: flex;
+  flex-direction: column;
+}
+
+.sideBlock {
+  padding: 24px 28px;
+  border-bottom: 2px solid #000000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sideLabel {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: #888888;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.sideLink {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: #000000;
+  text-decoration: none;
+  text-transform: uppercase;
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  transition: none;
+}
+
+.sideLink:hover {
+  border-bottom: 1px solid #000000;
+}
+
+.sideValue {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.statusBlock {
+  padding: 24px 28px;
+  border-bottom: 2px solid #000000;
+  background: #000000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statusBlock .sideLabel {
+  color: #888888;
+}
+
+.statusText {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.mainContent {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* BIO */
+.bioBlock {
+  border: 2px solid #000000;
+  padding: 28px 32px;
+  position: relative;
+}
+
+.blockLabel {
+  position: absolute;
+  top: -1px;
+  left: 20px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  background: #ffffff;
+  padding: 0 8px;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+.bioPara {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  line-height: 1.8;
+  color: #222222;
+  margin-bottom: 16px;
+}
+
+.bioPara:last-child {
+  margin-bottom: 0;
+}
+
+/* SKILL STACK */
+.skillBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.skillTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+.skillTable {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  border: 2px solid #000000;
+}
+
+.skillCol {
+  border-right: 2px solid #000000;
+}
+
+.skillCol:last-child {
+  border-right: none;
+}
+
+.skillHeader {
+  background: #000000;
+  color: #ffffff;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 10px 14px;
+  border-bottom: 2px solid #000000;
+}
+
+.skillItem {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.72rem;
+  color: #000000;
+  padding: 8px 14px;
+  border-bottom: 1px solid #dddddd;
+  letter-spacing: 0.05em;
+  cursor: default;
+  position: relative;
+}
+
+.skillItem:last-child {
+  border-bottom: none;
+}
+
+.skillItem::after {
+  content: '• • •';
+  position: absolute;
+  bottom: 2px;
+  left: 14px;
+  font-size: 0.4rem;
+  letter-spacing: 0.2em;
+  color: #000000;
+  opacity: 0;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.skillItem:hover::after {
+  opacity: 1;
+}
+
+.skillItem:hover {
+  background: #f5f5f5;
+}
+
+/* WORK EXPERIENCE */
+.expBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.expCard {
+  border: 2px solid #000000;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.expHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.expLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.expRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.expRole {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: #000000;
+}
+
+.expCompany {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #555555;
+}
+
+.expPeriod {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+.expDuration {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  color: #888888;
+  text-transform: uppercase;
+}
+
+.expPoints {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expPoints li {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.75rem;
+  color: #333333;
+  line-height: 1.6;
+  padding-left: 4px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 3px solid #000000;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sideBlock,
+  .statusBlock {
+    border-right: 2px solid #000000;
+  }
+
+  .mainContent {
+    padding: 28px 24px;
+  }
+
+  .headerLeft {
+    min-width: unset;
+    padding: 24px;
+  }
+
+  .headerRight {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .sideBlock,
+  .statusBlock {
+    border-right: none;
+  }
+
+  .skillTable {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .expHeader {
+    flex-direction: column;
+  }
+
+  .expRight {
+    align-items: flex-start;
+  }
+}

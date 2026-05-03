@@ -1,0 +1,275 @@
+.hero {
+  min-height: 100vh;
+  background: #000000;
+  border-bottom: 5px solid #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding-top: 84px; /* navbar + ticker */
+  position: relative;
+}
+
+/* ---------- MAIN GRID ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: 62% 38%;
+  flex: 1;
+  border-top: 3px solid #ffffff;
+}
+
+/* ---------- LEFT — NAME BLOCK ---------- */
+.nameBlock {
+  padding: 48px 48px 40px;
+  border-right: 5px solid #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.roleStamps {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.stamp {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  border: 2px solid #ffffff;
+  padding: 4px 12px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.nameWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.firstName {
+  font-size: clamp(5rem, 12vw, 10rem);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+}
+
+.lastName {
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  font-weight: 900;
+  color: #444444;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+}
+
+.taglineBlock {
+  border-left: 3px solid #ffffff;
+  padding-left: 16px;
+}
+
+.tagline {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  color: #cccccc;
+  line-height: 1.8;
+}
+
+.heroCta {
+  display: flex;
+  gap: 0;
+}
+
+.ctaBtn {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  background: #ffffff;
+  color: #000000;
+  border: 3px solid #ffffff;
+  padding: 14px 28px;
+  cursor: crosshair;
+  text-transform: uppercase;
+  transition: none;
+}
+
+.ctaBtn:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.ctaBtnOutline {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  background: #000000;
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  border-left: none;
+  padding: 14px 28px;
+  cursor: crosshair;
+  text-transform: uppercase;
+  transition: none;
+}
+
+.ctaBtnOutline:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* ---------- RIGHT — ROLE CARDS ---------- */
+.roleBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.roleCard {
+  flex: 1;
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  border-bottom: 3px solid #ffffff;
+  transition: none;
+}
+
+.roleCard:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.roleCard:hover .roleNum,
+.roleCard:hover .roleSkills {
+  color: #000000;
+}
+
+.roleNum {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: #666666;
+  text-transform: uppercase;
+}
+
+.roleTitle {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+
+.roleSkills {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: #888888;
+  line-height: 1.8;
+}
+
+/* ---------- BOTTOM BAR ---------- */
+.bottomBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 48px;
+  border-top: 3px solid #ffffff;
+  background: #000000;
+}
+
+.mono {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #888888;
+}
+
+.available {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: inline-block;
+  animation: blink 1.2s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nameBlock {
+    border-right: none;
+    border-bottom: 5px solid #ffffff;
+    padding: 32px 24px;
+  }
+
+  .roleBlock {
+    flex-direction: row;
+  }
+
+  .roleCard {
+    flex: 1;
+    border-bottom: none;
+    border-right: 3px solid #ffffff;
+    padding: 28px 20px;
+  }
+
+  .roleCard:last-child {
+    border-right: none;
+  }
+
+  .firstName {
+    font-size: clamp(4rem, 15vw, 8rem);
+  }
+
+  .lastName {
+    font-size: clamp(2.5rem, 10vw, 5rem);
+  }
+}
+
+@media (max-width: 560px) {
+  .roleBlock {
+    flex-direction: column;
+  }
+
+  .roleCard {
+    border-right: none;
+    border-bottom: 3px solid #ffffff;
+  }
+
+  .bottomBar {
+    padding: 10px 20px;
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+  }
+
+  .heroCta {
+    flex-direction: column;
+  }
+
+  .ctaBtnOutline {
+    border-left: 3px solid #ffffff;
+    border-top: none;
+  }
+}

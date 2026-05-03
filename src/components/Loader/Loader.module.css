@@ -1,0 +1,154 @@
+/* ── Overlay ── */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+.overlay.exit {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* ── Scanlines ── */
+.scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 2px,
+    rgba(255, 255, 255, 0.018) 2px,
+    rgba(255, 255, 255, 0.018) 4px
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ── Center content ── */
+.center {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+/* ── Letters row ── */
+.textRow {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  letter-spacing: -0.02em;
+}
+
+.letter {
+  font-family: "Arial Black", "Helvetica Neue", sans-serif;
+  font-weight: 900;
+  font-size: clamp(72px, 14vw, 160px);
+  color: #fff;
+  opacity: 0;
+  transform: translateY(18px) skewX(-4deg);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  line-height: 1;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.letter.visible {
+  opacity: 1;
+  transform: translateY(0) skewX(0deg);
+}
+
+/* Dot is smaller */
+.dot {
+  font-size: clamp(40px, 8vw, 90px);
+  color: #fff;
+}
+
+/* ── Progress bar ── */
+.barTrack {
+  width: clamp(200px, 40vw, 480px);
+  height: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: visible;
+}
+
+.barFill {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: none;
+}
+
+.barFill.barAnimate {
+  animation: fillBar 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Glowing leading edge */
+.barGlow {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 40px;
+  height: 1px;
+  transform: translate(-100%, -50%);
+  background: transparent;
+  box-shadow: 0 0 12px 6px rgba(255, 255, 255, 0.9),
+    0 0 30px 12px rgba(255, 255, 255, 0.4);
+  transition: none;
+}
+
+.barGlow.barAnimate {
+  animation: glowSweep 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes fillBar {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes glowSweep {
+  0% {
+    left: 0%;
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 1;
+  }
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+/* ── Label ── */
+.label {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  color: rgba(255, 255, 255, 0.35);
+  text-transform: uppercase;
+  transition: opacity 0.4s ease;
+}
+
+.labelFade {
+  opacity: 0;
+}

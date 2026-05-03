@@ -1,0 +1,191 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: #000000;
+  border-bottom: 3px solid #ffffff;
+}
+
+/* ---------- TOP BAR ---------- */
+.topBar {
+  display: flex;
+  align-items: stretch;
+  height: 52px;
+}
+
+/* ---------- LOGO ---------- */
+.logo {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  border-right: 3px solid #ffffff;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  cursor: pointer;
+  min-width: 80px;
+  transition: none;
+}
+
+.logo:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.logo a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- DESKTOP NAV LINKS ---------- */
+.navLinks {
+  display: flex;
+  align-items: stretch;
+  list-style: none;
+  margin-left: auto;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  border-left: 3px solid #ffffff;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-decoration: none;
+  height: 100%;
+  transition: none;
+}
+
+.navLink:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* ---------- HAMBURGER ---------- */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 0 20px;
+  background: transparent;
+  border: none;
+  border-left: 3px solid #ffffff;
+  cursor: crosshair;
+  margin-left: auto;
+  height: 100%;
+}
+
+.bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #ffffff;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+/* HAMBURGER → X ANIMATION */
+.barTop {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.barMid {
+  opacity: 0;
+}
+
+.barBot {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ---------- MOBILE MENU ---------- */
+.mobileMenu {
+  display: none;
+  flex-direction: column;
+  border-top: 2px solid #ffffff;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease;
+}
+
+.mobileMenuOpen {
+  max-height: 400px;
+}
+
+.mobileLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 2px solid #333333;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-decoration: none;
+  transition: none;
+}
+
+.mobileLink:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.mobileLink:last-child {
+  border-bottom: none;
+}
+
+.mobileLinkArrow {
+  font-size: 0.8rem;
+  color: #555555;
+}
+
+.mobileLink:hover .mobileLinkArrow {
+  color: #000000;
+}
+
+/* ---------- RESPONSIVE BREAKPOINTS ---------- */
+
+/* DESKTOP — show nav links, hide hamburger */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none;
+  }
+
+  .navLinks {
+    display: flex;
+  }
+
+  .mobileMenu {
+    display: none !important;
+  }
+}
+
+/* TABLET + MOBILE — hide nav links, show hamburger */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .navLinks {
+    display: none;
+  }
+
+  .mobileMenu {
+    display: flex;
+  }
+
+  .logo {
+    border-right: 3px solid #ffffff;
+  }
+}
