@@ -183,7 +183,7 @@ export const frontendProjects = [
       "Personal portfolio for client Gautham. Structured layout with project showcasing, smooth scroll, and mobile-first approach.",
     tags: ["REACT", "CSS", "RESPONSIVE"],
     image: "/images/frontend/gautham.png",
-    link: "https://gautham-portfoli.netlify.app/",
+    link: "https://gautham-devfolio.netlify.app/",
   },
   {
     id: "f05",
